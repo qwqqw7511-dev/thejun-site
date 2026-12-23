@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>THE JUN</title><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta property="og:title" content="GENTLE 7팀 상담 교육실"><meta property="og:description" content="고객 상담 훈련에 참여하세요."><meta property="og:image" content="https://thejun.co.kr/og.jpg"><link rel="icon" href="training/afg-symbol.png"><style>
+@font-face{font-family:P;src:url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@1.3.9/packages/pretendard/dist/web/variable/woff2/PretendardVariable.woff2) format("woff2");font-weight:45 920;font-display:swap}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{font:500 17px/1.6 P,"Malgun Gothic",sans-serif;color:#0b0b0c;background:#fff;word-break:keep-all;min-height:100svh}main{display:grid;grid-template-rows:auto 1fr;min-height:100svh}header{background:#0b0b0c;color:#fff;padding:26px 20px 24px}header small{display:block;font-size:14px;color:#b9bec4;margin-top:10px}.f{width:100%;max-width:440px;margin:0 auto;padding:22px 20px 36px}@media(min-width:900px){main{grid-template:none/1fr 1fr}header{padding:56px;display:flex;flex-direction:column;justify-content:space-between}header h1{font-size:clamp(44px,4.6vw,72px)}.f{align-self:center;padding:40px 20px}}
+h1{font-size:30px;letter-spacing:-.04em;font-weight:800;line-height:1.25}h2{font-size:22px;line-height:1.35;letter-spacing:-.02em;margin:0 0 8px}nav{display:grid;grid-template-columns:1fr 1fr;margin-bottom:20px}nav button{margin:0;background:none;color:#4b5158;border-bottom:2px solid #d5d9de;border-radius:0}nav button[aria-selected=true]{color:#0b0b0c;border-color:#0b0b0c}
+p{color:#4b5158}button,input:not([type=checkbox]){font:inherit;width:100%;min-height:54px;border-radius:14px;border:0}button{font-weight:700;background:#0b0b0c;color:#fff;cursor:pointer;margin-top:16px}
+button.k{background:#fee500;color:#191600}button.t{background:none;color:#4b5158;text-decoration:underline;text-underline-offset:4px;font-weight:500;margin-top:4px}button:disabled{opacity:.45;cursor:default}
+input:not([type=checkbox]){border:2px solid #0b0b0c;padding:0 16px;margin-top:6px}form label{display:block;margin-top:14px;font-weight:700}form small{display:block;color:#4b5158;font-weight:500}label.a{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-weight:700}label.a input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:#0b0b0c}
+dl{font-size:15px;line-height:1.55;background:#e8f0f8;border-radius:14px;padding:14px 16px;margin-top:10px}dt{font-weight:700}dd{margin:0 0 8px;color:#333a40}dd:last-child{margin:0}
+#er{color:#c0211c;margin-top:14px;font-weight:600}:focus-visible{outline:3px solid #2f7fd6;outline-offset:2px}</style></head><body><main hidden><header><h1>THE JUN에 오신 걸<br>환영합니다</h1><small>최민준 SM, 승인된 팀원만 쓸 수 있습니다</small></header><div class="f">
+<nav role="tablist" id="tb"><button role="tab" id="t1">로그인</button><button role="tab" id="t7">가입 신청</button></nav>
+<section id="s1" hidden><form id="lf"><label>아이디<input type="text" id="li" maxlength="40" autocomplete="username" autocapitalize="none" spellcheck="false" required></label><label>비밀번호<input type="password" id="lp" maxlength="100" autocomplete="current-password" required></label><button id="lg">로그인</button></form><button class="t" id="fo">비밀번호를 잊으셨나요?</button></section>
+<section id="s7" hidden><p id="i7"></p>
+<div id="cs"><label class="a"><input type="checkbox" id="ag"><span>[필수] 개인정보 수집·이용에 동의합니다</span></label>
+<dl><dt>받는 것</dt><dd>카카오 회원번호(알아볼 수 없게 바꾼 값), 닉네임, 실명, 아이디, 비밀번호(알아볼 수 없게 바꾼 값), 로그인한 기기 표시</dd><dt>쓰는 곳</dt><dd>본인 확인, 사용 승인과 관리</dd><dt>보관</dt><dd>사용이 끝난 뒤 1년</dd><dt>동의하지 않으면</dt><dd>이 사이트를 쓸 수 없습니다.</dd></dl></div>
+<button class="k" id="go" disabled>카카오로 본인 확인</button></section>
+<section id="s2" hidden><h2>카카오 확인을 기다리고 있습니다</h2><p>새로 열린 창에서 로그인하면 이 화면이 자동으로 넘어갑니다. 그 창이 안 닫히거나 글자가 깨져 보여도 확인은 된 것이니, 창을 닫고 이 화면으로 돌아오세요.</p><button class="t" id="re">처음부터 다시 하기</button></section>
+<section id="s3" hidden><h2 id="h3"></h2><p id="i3"></p><form id="fm"><label id="nl">실명<input type="text" id="nm" maxlength="20" autocomplete="name"></label><label>아이디<small>영문, 숫자로 3자 이상</small><input type="text" id="id" maxlength="32" autocomplete="username" autocapitalize="none" spellcheck="false" required></label><label>비밀번호<small>8자 이상</small><input type="password" id="p1" maxlength="100" autocomplete="new-password" required></label><label>비밀번호 확인<input type="password" id="p2" maxlength="100" autocomplete="new-password" required></label><button id="ok"></button></form></section>
+<section id="s4" hidden><h2>승인을 기다리고 있습니다</h2><p><b id="who"></b> 이름으로 요청했습니다. 승인되면 자동으로 열립니다.</p><button class="t" id="ot">다른 아이디로 로그인</button></section>
+<section id="s5" hidden><h2>사용이 중지되었습니다</h2><p>다시 쓰려면 관리자에게 문의해 주세요.</p><button class="t" id="o2">다른 아이디로 로그인</button></section>
+<section id="s6" hidden><h2>인터넷 연결이 필요합니다</h2><p>처음 열거나 새로 바뀐 화면은 인터넷에 연결되어야 열립니다.</p><button id="rt">다시 열기</button></section>
+<p id="er" role="alert"></p></div></main><script>(()=>{
+// 화면 내용은 잠겨 있다. 승인된 사람만 서버에서 열쇠를 받아 이 기기에서 푼다.
+const LOCK={"kid": "20261223-185207", "body": "Q+utlGQNWvThz4pGvthQ/38JSPNkUbs4U3ZUggrXnxfc+hkXVNo1SIofJ799XHRVLke9BNoJenOUHvrM9ZUhR+bU2gxTdmznAL3Kil4Uc7+Pd7+mzHD0GAmm1Y2aBavRoCNByzzpjQq1gzfa3Z/IlQXA1mNUVDxRzB7xDCGGqIAU5e/zL8XLzWu31iwYvCaVbKg4unSrlqEU8VF6optOz/lgYyYDGWyM7K8qnNBqatWpXYQ4NtCQkVdTRp1T5C+coNJHQ4g5GSFHx+Tv+qov9rF3QAk4YSrvaeYpU8pAbzi7v1Z2pxI06r4Z8v0ktrVwFFpSWWYtzbY3ecZfnlX0DpaGv9jEfd0rEeWtAFiEkmogCmJz3dNtZRG3QbYS6VY8d0MKukEsKVjGGNaJIMjkBWywtptKpu5gPLrVfK3cea2DyKoxk6WuaKZX/+BjY+oAysKaVcgGeT6CkZSFKmI3Q7nMf66qOn5ySVPcyeONLDNfBk+OnX0cq4vtpnzf1mAkCV1V2s0NVi6gHlXJNtmMjwpEzJOAfcF2/20pMVmnmczEa5yxRqCuKseqRkwrAYa0YwIAxHNbPX9LHvnMg2/p7X91YYM8pCFeemOZ1hjZ6wxVuZ3i5u6TuCPI0rt+SMqyF8kAD7ba84+2ECKfmD1ExgNBCrwC/h+lPE23UduZNr3uLB6GqOqx6hwWtTRi/DOToO+5vHCyYj/98GbV+cl+9a9Gd9RIizSnHnijdtQl6vobbjr42hyy0mVZeoA4LbTwhN4GIUiDQlicEmIS7h615mNdnGf1oKS3Wr7y3qNJlZgiYU90RT3mxDKHcCK29gslz+xRsFa6IseyYfTRbGGdvyqsC+cafpUwXHxrtzd0I/AwLEsmtfN+Ip1xsVf6g5Z1udG/NfOYaiwWUsBfwauFsI0srIgBt21hGyEbuctfAsGQGRWZjUyR8ubTIUi0wV295x6/q5xKgtuc9MmRm7dIRQ=="},API="https://radipyvyhczezynvcluo.supabase.co/functions/v1/training/",KAKAO="https://zyjrhmgdmqaamxqyhjit.supabase.co/functions/v1/revelab-login",$=i=>document.getElementById(i);
+const get=k=>{try{return localStorage.getItem(k)}catch{return null}},set=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}};
+const J=(k,d)=>{try{return JSON.parse(get(k))||d}catch{return d}},wait=ms=>new Promise(r=>setTimeout(r,ms)),bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let run=0,pass={};
+const show=n=>{document.querySelector('main').hidden=false;for(let i=1;i<8;i++)$('s'+i).hidden=i!=n;$('tb').hidden=n!=1&&n!=7;$('t1').setAttribute('aria-selected',n==1);$('t7').setAttribute('aria-selected',n==7);$('er').textContent=''};
+const err=e=>$('er').textContent=e.message||e;
+async function call(path,body){let r;try{r=await fetch(API+path,{method:body?'POST':'GET',cache:'no-store',headers:{...(!body&&get('g7-device')?{Authorization:'Bearer '+get('g7-device')}:{}),...(body?{'Content-Type':'application/json'}:{})},body:body&&JSON.stringify(body)})}catch{throw Object.assign(Error('서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요.'),{off:1})}
+ const d=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(Error(d.error||'다시 시도해 주세요.'),{status:r.status});return d}
+const ask=()=>call('gate?kid='+LOCK.kid);
+const keep=k=>{const m=J('thejun-key',{});delete m[LOCK.kid];set('thejun-key',JSON.stringify(Object.fromEntries([...Object.entries(m).slice(-3),[LOCK.kid,k]])))};
+const forget=()=>{set('thejun-key');set('g7-device')};
+async function render(k){const b=bytes(LOCK.body),key=await crypto.subtle.importKey('raw',bytes(k),'AES-GCM',false,['decrypt']);
+ const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12)));
+ // 이미 연 화면도 승인이 풀리면 닫는다. 서버가 잠깐 멈춘 것은 넘어간다
+ if(self==top){const again=()=>ask().then(d=>{if(d.state!='approved'){set('thejun-key');location.reload()}},e=>{if(e.status==401){forget();location.reload()}});setTimeout(again,1500);setInterval(()=>{if(!document.hidden)again()},600000)}
+ // 받는 중에 바꿔 쓰면 이 로그인 화면의 모양이 본 화면에 섞인다. 다 받은 뒤에 바꾼다
+ if(document.readyState=='loading')await new Promise(r=>addEventListener('DOMContentLoaded',r));await wait(0);
+ document.open();document.write(h);document.close()}
+async function enter(){const me=++run;
+ for(let first=true;me==run;first=false){let d;try{d=await ask()}catch(e){if(me!=run)return;if(e.status==401){set('g7-device');return start()}if(first){show(6);if(!e.off)err(e);return}await wait(15000);continue}
+  if(me!=run)return;
+  if(d.state=='approved'){keep(d.key);return render(d.key)}
+  if(d.state!='pending')return show(5);
+  if($('s4').hidden)show(4);$('who').textContent=d.name;await wait(8000)}}
+let pop; // 레브랩 완료 화면은 글자가 깨져 보여서, 로그인이 확인되면 그 창을 닫는다
+const done=()=>{try{pop&&pop.close()}catch{}pop=0;focus()};
+async function login(s){const me=++run;show(2);const end=Date.now()+300000;
+ while(me==run&&Date.now()<end){try{const d=await call('gate/login',{s});if(me!=run)return;
+   if(d.state!='wait'){done();return form(d)}
+   $('er').textContent=''}catch(e){if(me!=run)return;err(e);if(e.status==400){set('thejun-s');ask7();return err(e)}}
+  await wait(2000)}
+ if(me==run){set('thejun-s');ask7();err('확인 시간이 지났습니다. 다시 눌러 주세요.')}}
+function start(){run++;show(1)}
+// 가입 신청(동의 필요)과 비밀번호 찾기가 같은 카카오 확인을 쓴다
+function ask7(forgot){run++;show(7);$('cs').hidden=!!forgot;$('i7').textContent=forgot?'가입할 때 쓴 카카오로 확인하면 비밀번호를 새로 정할 수 있습니다.':'카카오로 본인 확인을 한 번 하고 실명, 아이디, 비밀번호를 정하면 관리자에게 승인 요청이 갑니다.';$('go').disabled=!forgot&&!$('ag').checked}
+// 카카오 확인 뒤: 처음이면 가입, 이미 가입한 사람이면 아이디·비밀번호만 정한다
+function form(d){pass=d;show(3);const n=d.state=='new';$('h3').textContent=n?'가입 정보를 적어 주세요':d.login?'비밀번호를 새로 정해 주세요':'아이디와 비밀번호를 정해 주세요';$('i3').textContent=n?'관리자가 실명을 보고 승인합니다.':'다음부터 이 아이디와 비밀번호로 로그인합니다.'+(d.login?' 다른 기기는 로그아웃됩니다.':'');$('nl').hidden=!n;$('nm').required=n;$('id').value=d.login||'';$('ok').textContent=n?'승인 요청 보내기':'저장하고 들어가기';(n?$('nm'):d.login?$('p1'):$('id')).focus()}
+const busy=async(b,f)=>{b.disabled=true;$('er').textContent='';try{await f()}catch(x){err(x)}finally{b.disabled=false}};
+$('t1').onclick=start;$('t7').onclick=()=>ask7();$('fo').onclick=()=>ask7(1);
+$('ag').onchange=()=>$('go').disabled=!$('ag').checked;
+$('lf').onsubmit=e=>{e.preventDefault();busy($('lg'),async()=>{const d=await call('gate/enter',{login:$('li').value,password:$('lp').value});$('lp').value='';set('g7-device',d.device);enter()})};
+$('go').onclick=()=>{const s=[...crypto.getRandomValues(new Uint8Array(32))].map(x=>x.toString(16).padStart(2,'0')).join(''),u=KAKAO+'?s='+s;set('thejun-s',JSON.stringify({s,t:Date.now(),a:$('ag').checked}));if(!(pop=open(u,'_blank')))location.href=u;login(s)};
+$('fm').onsubmit=e=>{e.preventDefault();if($('p1').value!=$('p2').value)return err('비밀번호 확인이 다릅니다.');busy($('ok'),async()=>{const c={login:$('id').value,password:$('p1').value},n=pass.state=='new';
+ if(n&&!$('ag').checked&&!J('thejun-s',{}).a){ask7();return err('개인정보 수집·이용에 동의한 뒤 카카오 확인을 해 주세요.')}
+ try{const d=await(n?call('gate/signup',{...c,token:pass.token,name:$('nm').value,agree:true}):call('gate/account',{...c,ticket:pass.ticket}));$('p1').value=$('p2').value='';set('thejun-s');set('g7-device',d.device);enter()}
+ catch(x){if(x.status==409){set('thejun-s');ask7(!n)}throw x}})};
+$('re').onclick=()=>{set('thejun-s');start()};$('ot').onclick=$('o2').onclick=()=>{forget();start()};$('rt').onclick=()=>location.reload();
+const k=J('thejun-key',{})[LOCK.kid],w=J('thejun-s',{});
+if(k)render(k).catch(()=>{set('thejun-key');location.reload()});
+else if(get('g7-device'))enter();
+else if(w.s&&Date.now()-w.t<300000)login(w.s);
+else start();
+})()</script></body></html>
