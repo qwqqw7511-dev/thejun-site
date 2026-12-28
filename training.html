@@ -12,7 +12,7 @@ dl{font-size:15px;line-height:1.55;background:#e8f0f8;border-radius:14px;padding
 <section id="s1" hidden><form id="lf"><label>아이디<input type="text" id="li" maxlength="40" autocomplete="username" autocapitalize="none" spellcheck="false" required></label><label>비밀번호<input type="password" id="lp" maxlength="100" autocomplete="current-password" required></label><label class="a"><input type="checkbox" id="au"><span>자동 로그인<small>여럿이 쓰는 PC에서는 꺼 주세요</small></span></label><button id="lg">로그인</button></form><button class="t" id="fo">비밀번호를 잊으셨나요?</button></section>
 <section id="s7" hidden><p id="i7"></p>
 <div id="cs"><label class="a"><input type="checkbox" id="ag"><span>[필수] 개인정보 수집·이용에 동의합니다</span></label>
-<dl><dt>받는 것</dt><dd>카카오 회원번호(알아볼 수 없게 바꾼 값), 닉네임, 실명, 아이디, 비밀번호(알아볼 수 없게 바꾼 값), 로그인한 기기 표시</dd><dt>쓰는 곳</dt><dd>본인 확인, 사용 승인과 관리</dd><dt>보관</dt><dd>사용이 끝난 뒤 1년</dd><dt>동의하지 않으면</dt><dd>이 사이트를 쓸 수 없습니다.</dd></dl></div>
+<dl><dt>받는 것</dt><dd>카카오 회원번호(알아볼 수 없게 바꾼 값), 닉네임, 실명, 아이디, 비밀번호(알아볼 수 없게 바꾼 값), 로그인한 기기 표시, 화면을 연 횟수(이름 없이)</dd><dt>쓰는 곳</dt><dd>본인 확인, 사용 승인과 관리, 이용 횟수 집계</dd><dt>보관</dt><dd>사용이 끝난 뒤 1년</dd><dt>동의하지 않으면</dt><dd>이 사이트를 쓸 수 없습니다.</dd></dl></div>
 <button class="k" id="go" disabled>카카오로 본인 확인</button></section>
 <section id="s2" hidden><h2>카카오 확인을 기다리고 있습니다</h2><p>새로 열린 창에서 로그인하면 이 화면이 자동으로 넘어갑니다. 그 창이 안 닫히거나 글자가 깨져 보여도 확인은 된 것이니, 창을 닫고 이 화면으로 돌아오세요.</p><button class="t" id="re">처음부터 다시 하기</button></section>
 <section id="s3" hidden><h2 id="h3"></h2><p id="i3"></p><form id="fm"><label id="nl">실명<input type="text" id="nm" maxlength="20" autocomplete="name"></label><label>아이디<small>영문, 숫자로 3자 이상</small><input type="text" id="id" maxlength="32" autocomplete="username" autocapitalize="none" spellcheck="false" required></label><label>비밀번호<small>8자 이상</small><input type="password" id="p1" maxlength="100" autocomplete="new-password" required></label><label>비밀번호 확인<input type="password" id="p2" maxlength="100" autocomplete="new-password" required></label><button id="ok"></button></form></section>
@@ -21,7 +21,7 @@ dl{font-size:15px;line-height:1.55;background:#e8f0f8;border-radius:14px;padding
 <section id="s6" hidden><h2>인터넷 연결이 필요합니다</h2><p>처음 열거나 새로 바뀐 화면은 인터넷에 연결되어야 열립니다.</p><button id="rt">다시 열기</button></section>
 <p id="er" role="alert"></p></div></main><script>(()=>{
 // 화면 내용은 잠겨 있다. 승인된 사람만 서버에서 열쇠를 받아 이 기기에서 푼다.
-const LOCK={"kid": "20261226-220254", "body": "3O4wLV9NHYevH5QZcIdv9wW5Nc77qnlihM6FbCX7x8xVI5L4wTY3heCzSsER8cdAvOkjlrArw7YJyjID/Sp5AAwEg24pRRL9zOi/KIyHtfUacAvVGZJ6/G+VX0bkvpjHnM1e8ANySc0sv9fTsH4+4AqSxVm/e1vZ2OdPhL01rGxjNOVwve1ahdxTnDoXVkglOI5UJluL50zQD3staX6DQwUQjDx4kkJTNkt5ziAjcCd8RrLzCZ5u5PA3yVpgzzLYic0cVNYRlkpwUpXdWsHVSFR1SZTvgvc3wAucrv+Y/xtzdrR6jzVd9q0xnTuYqUJTcJ2ZeOgQIwtsODZT/8ftNXugFfE1iiVqQnceGwHaY8SgAInEKxnM4RpKLffP3eEeCM5YQ8Np45eJXQLvVzQuCfsT6YSLj/BX1x9C+LqWoqxQqhz2mB8IP12OQbgwo2fNFTV0r2tCxpksiF8CIh4PfNfX16eVmDKKPG0n8cg037ZN8FNYWPs1vZwrhXvYjdqiovaUyiLxIfVNtBhGfG45r1MC/tO1rWmlCd98Pm+7tSat+PE/th3o8ssSYVlHnC2WDVf6mWWJ/8fmf/Q2cZcE+mK2QxzCGCPVpHpag+2PzEn85uaRPE57z+ee835CT0iMt6GY/NNXry5KsYothEDjNK+ynFFFQfv7vFPaX4mAq8YRaudq6fYUKH2NUR8Mb2ZEC8sk2+2RRfKRDIbAwRBItOJR9btrbLMPuQXviCVFKgDgRvf/SA/Cyhlo6AhbuKBQ2ofQ/rpdiEStlSdjgepRFOrpiEpFFdjbF3beHOao919YJ4FVtnrqrvu8vi72vCdVd1A+PUHWOg14Oj8gV6zBE8gd6FEKVz7DoPtX8+nS9YeZe4dBQr68tnDfahwgJN4B0VQNRp33Q73KtvbQ1d1n+DIrO8zacORor7j0K7LOWXLhGJ1TY0UgwYOCc1T44cW1kg1KQxnKnTL8zzKXkiP+tA=="},API="https://radipyvyhczezynvcluo.supabase.co/functions/v1/training/",KAKAO="https://zyjrhmgdmqaamxqyhjit.supabase.co/functions/v1/revelab-login",$=i=>document.getElementById(i);
+const LOCK={"kid": "20261228-100403", "body": "wfrv5C1542P5Z6rmEgl5skMUZINLe/8s4TSv2G/MOR410vJrFsljHz/iC7ERnBd/8wtG0IljQc0Nlixjh6KNTh9UOziCBxcow4Tsr2z3PNx9apCUQcwN1/DHtbBdSiBC0z5zl1d9dd5gGAjo3MnZ867yghpv6Iq3bmp++HP65Dhx6gBwr6vckaRuTBCR0B3by+Z/moGFvMkqkHw+ZmdYgRwxfKaJx+lei/WMBgBRDUb4/T98rmL9o13uruxamVmlm+lRTdR8AOP33fUKTJ6GWdikSmXz1cyGJ2COVKcKIqFRYKqAmFo2rm0nuwTa8MqfrMZKIieEwszXHrAp3Rbbguz95ShuaXJfG9dzwbl8lKQtQCNsHcT4OTQY8MEhVpAEA1sNolKZVUHRTKuR5AccvdRV5X0CInyx/9l0v7YcmnNMun8lK4u5V6kZGZ77klt+QC2QpAeoZ2XO5Hslx7ayh0OUAZ+f4EyTAcdYO3Ec8yVBOp3FjjSgcUtYyMBeWkamJ4n265XRp4q5HHYjh5il3T8novkcnNApGNaHaqg4n9pUdboSAxKGiaXVMukNxSzZzY2kFh3mmHFgIvfTicY+C/26uw1WhQhmn0JBtR5oiBwrq3gazI7rTb4NNVz23qSGMdG9hz0520ioiEPGC2GwkU76qoIKCPhX97HFyA4HOm44tTWaN0pHSMa8oVXUpqqWbeQgSxNIiuifO33AWlYb8HqIRFYFNNtEXcTqpCB7FNAI5X4awE9zfCAG9djx2xRPCfGiJlRYJP9RDVPZEeCo3EsgFL5spc+9c4F1a7VxR+zjfGv9oxfTLXHKo6sd4lA76zmsu936a5TOwKvkOBfscc5Ot/A9CFYd1b6Eul2tgK50qGpUUTgfZ9jwgKlRH8KGD+vvph5JapBCusISM43yHGaeEV3ZodR1mC8HAoscvgDJZelK+DikXUHb0NJTrpU8R6bOSx26VCOqnQqrKtCnDQ=="},API="https://radipyvyhczezynvcluo.supabase.co/functions/v1/training/",KAKAO="https://zyjrhmgdmqaamxqyhjit.supabase.co/functions/v1/revelab-login",$=i=>document.getElementById(i);
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},set=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}};
 const J=(k,d)=>{try{return JSON.parse(get(k))||d}catch{return d}},wait=ms=>new Promise(r=>setTimeout(r,ms)),bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 let run=0,pass={};
@@ -31,13 +31,16 @@ async function call(path,body){let r;try{r=await fetch(API+path,{method:body?'PO
  const d=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(Error(d.error||'다시 시도해 주세요.'),{status:r.status});return d}
 const ask=()=>call('gate?kid='+LOCK.kid);
 const keep=k=>{const m=J('thejun-key',{});delete m[LOCK.kid];set('thejun-key',JSON.stringify(Object.fromEntries([...Object.entries(m).slice(-3),[LOCK.kid,k]])))};
+// 방문 수만 센다. 이름은 보내지 않는다. 화면을 열 때마다 한 번, 로그인 화면은 하루에 한 번
+const seen=door=>{if(self!=top)return;const day=new Date().toDateString();if(door){if(get('thejun-door')==day)return;set('thejun-door',day)}let b=get('thejun-visit');if(!b)set('thejun-visit',b=crypto.randomUUID());
+ const p=door?'door':(location.pathname.split('/').pop()||'index').replace('.html','');fetch(API+'usage',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({event:crypto.randomUUID(),browser:b,kind:'p:'+p})}).catch(()=>{})};
 const forget=()=>{set('thejun-key');set('g7-device');set('thejun-once')};
 // 자동 로그인을 끈 사람: 브라우저를 닫으면 사라지는 표시(쿠키)가 없거나 12시간이 지났으면 이 기기를 로그아웃한다
 const once=()=>{const t=+get('thejun-once');return t>0&&(Date.now()-t>43200000||!/(^|; )tj1=1/.test(document.cookie))};
 const leave=()=>{const t=get('g7-device');forget();if(t)fetch(API+'leave',{method:'POST',keepalive:true,headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:'{}'}).catch(()=>{})};
 const stay=on=>{set('thejun-auto',on?null:'0');if(on)set('thejun-once');else{document.cookie='tj1=1;path=/;samesite=lax'+(location.protocol=='https:'?';secure':'');set('thejun-once',Date.now())}};
 async function render(k){const b=bytes(LOCK.body),key=await crypto.subtle.importKey('raw',bytes(k),'AES-GCM',false,['decrypt']);
- const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12)));
+ const h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12)));seen();
  // 이미 연 화면도 승인이 풀리면 닫는다. 서버가 잠깐 멈춘 것은 넘어간다
  if(self==top){const again=()=>once()?(leave(),location.reload()):ask().then(d=>{if(d.state!='approved'){set('thejun-key');location.reload()}},e=>{if(e.status==401){forget();location.reload()}});setTimeout(again,1500);setInterval(()=>{if(!document.hidden)again()},600000)}
  // 받는 중에 바꿔 쓰면 이 로그인 화면의 모양이 본 화면에 섞인다. 다 받은 뒤에 바꾼다
@@ -57,7 +60,7 @@ async function login(s){const me=++run;show(2);const end=Date.now()+300000;
    $('er').textContent=''}catch(e){if(me!=run)return;err(e);if(e.status==400){set('thejun-s');ask7();return err(e)}}
   await wait(2000)}
  if(me==run){set('thejun-s');ask7();err('확인 시간이 지났습니다. 다시 눌러 주세요.')}}
-function start(){run++;show(1)}
+function start(){run++;show(1);seen(1)}
 // 가입 신청(동의 필요)과 비밀번호 찾기가 같은 카카오 확인을 쓴다
 function ask7(forgot){run++;show(7);$('cs').hidden=!!forgot;$('i7').textContent=forgot?'가입할 때 쓴 카카오로 확인하면 비밀번호를 새로 정할 수 있습니다.':'카카오로 본인 확인을 한 번 하고 실명, 아이디, 비밀번호를 정하면 관리자에게 승인 요청이 갑니다.';$('go').disabled=!forgot&&!$('ag').checked}
 // 카카오 확인 뒤: 처음이면 가입, 이미 가입한 사람이면 아이디·비밀번호만 정한다
